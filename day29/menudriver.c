@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main() {
+    int choice; float a, b;
+    printf("1.Add 2.Sub 3.Mul 4.Div\nChoose: "); scanf("%d", &choice);
+    printf("Enter 2 numbers: "); scanf("%f %f", &a, &b);
+    switch(choice) {
+        case 1: printf("Result: %.2f\n", a+b); break;
+        case 2: printf("Result: %.2f\n", a-b); break;
+        case 3: printf("Result: %.2f\n", a*b); break;
+        case 4: if(b!=0) printf("Result: %.2f\n", a/b); else printf("Zero Division Error\n"); break;
+    }
+    return 0;
+}
